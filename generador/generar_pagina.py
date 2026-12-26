@@ -90,10 +90,12 @@ def pie_pagina(extra_script=""):
 
 <footer class="pie">
   %(aviso)s
+  <p><span class="i18n-en">Visits are counted with GoatCounter, without cookies.</span><span class="i18n-es">Las visitas se cuentan con GoatCounter, sin cookies.</span></p>
 </footer>
 
 <script src="assets/site.js"></script>
 %(extra)s
+<script data-goatcounter="https://fermanpre.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </body>
 </html>
 """ % {
